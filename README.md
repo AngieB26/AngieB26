@@ -59,6 +59,6 @@
 
 ### 🌼 Conéctate conmigo
 <p align="center">
-  <a href="www.linkedin.com/in/angelina-sharely-barrientos-quispe-a57a09395" target="_blank">💼 LinkedIn</a> · 
+  <a href="https://www.linkedin.com/in/angelina-sharely-barrientos-quispe-a57a09395" target="_blank">💼 LinkedIn</a> · 
   <a href="mailto:angelina.barrientos.01@gmail.com">📧 Correo</a>
 </p>
